@@ -1,0 +1,68 @@
+
+    .slc-container {
+        display: flex;
+        gap: 30px;
+        margin-top: 20px;
+    }
+    
+    .slc-options {
+        flex: 1;
+    }
+    
+    .slc-preview {
+        flex: 1;
+        background: #f1f1f1;
+        padding: 20px;
+        border-radius: 5px;
+    }
+    
+    .login-preview {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+    
+    .login-preview h1 {
+        text-align: center;
+    }
+    
+    .login-preview h1 a {
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center center;
+        display: block;
+        width: 320px;
+        height: 120px;
+        margin: 0 auto;
+    }
+    
+    .login-preview form {
+        background: #fff;
+        padding: 20px;
+        border-radius: 5px;
+    }
+    
+    .login-preview label {
+        display: block;
+        margin-bottom: 5px;
+    }
+    
+    .login-preview .input {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+    }
+    
+    .login-preview .button {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+    }
+    
+    .preview-text {
+        text-align: center;
+        margin-top: 15px;
+    }
+    
